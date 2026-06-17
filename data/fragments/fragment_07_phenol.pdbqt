@@ -1,0 +1,19 @@
+REMARK  Name = 996
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1       0.901  -0.016   0.012  0.00  0.00    +0.117 A 
+ATOM      2  C   UNL     1       0.194  -1.216   0.006  0.00  0.00    +0.045 A 
+ATOM      3  C   UNL     1       0.233   1.203   0.011  0.00  0.00    +0.045 A 
+ATOM      4  C   UNL     1      -1.201  -1.190  -0.004  0.00  0.00    +0.004 A 
+ATOM      5  C   UNL     1      -1.161   1.228   0.000  0.00  0.00    +0.004 A 
+ATOM      6  C   UNL     1      -1.878   0.031  -0.008  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1       2.264   0.006   0.017  0.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1       2.587  -0.910  -0.010  0.00  0.00    +0.292 HD
+ENDBRANCH   1   7
+TORSDOF 1
